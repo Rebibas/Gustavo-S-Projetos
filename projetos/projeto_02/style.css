@@ -1,0 +1,31 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    position: relative;
+}
+.modal{
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(255, 155, 6, 0.411);
+    position: absolute;
+    left: 0;
+    top: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+.modal.is-active{
+    display: flex;
+}
+.container{
+    background-color: rgb(255, 238, 0);
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 40px;
+    text-align: center;
+}
