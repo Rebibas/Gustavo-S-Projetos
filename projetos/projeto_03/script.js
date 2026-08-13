@@ -31,6 +31,7 @@ function mostrarFrase(){
     if (indice ===20){
         btnFrase.classList.remove
         btnFrase.classList.add("btnFrase-is-active")
+        frase.textContent=frases[indice]
     }
     else{
     frase.textContent=frases[indice]}
