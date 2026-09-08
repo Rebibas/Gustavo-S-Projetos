@@ -1,0 +1,472 @@
+/* ============================= */
+/* RESET */
+/* ============================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    background-color: #f3ecdd;
+
+    color: #493b30;
+
+    font-family: Arial, sans-serif;
+}
+
+
+/* ============================= */
+/* HEADER */
+/* ============================= */
+
+header {
+
+    width: 100%;
+    height: 70px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 10%;
+
+    background-color: #ebe2cf;
+
+    border-bottom: 1px solid #d0c4ad;
+}
+
+
+.logo {
+
+    font-family: Georgia, serif;
+
+    font-size: 23px;
+
+    font-weight: bold;
+
+    color: #56603f;
+}
+
+
+nav {
+
+    display: flex;
+
+    gap: 30px;
+}
+
+
+nav a {
+
+    color: #5b4d40;
+
+    text-decoration: none;
+
+    font-size: 15px;
+
+    transition: 0.2s;
+}
+
+
+nav a:hover {
+
+    color: #68744b;
+}
+
+
+/* ============================= */
+/* CONTEÚDO */
+/* ============================= */
+
+main {
+
+    width: 70%;
+
+    max-width: 950px;
+
+    margin: 60px auto;
+}
+
+
+/* ============================= */
+/* TÍTULO PRINCIPAL */
+/* ============================= */
+
+.inicio {
+
+    text-align: center;
+
+    margin-bottom: 65px;
+}
+
+
+.inicio h1 {
+
+    font-family: Georgia, serif;
+
+    font-size: 45px;
+
+    color: #46372c;
+
+    margin-bottom: 18px;
+}
+
+
+.inicio p {
+
+    color: #786b5c;
+
+    font-size: 17px;
+}
+
+
+/* ============================= */
+/* CATEGORIAS */
+/* ============================= */
+
+.categoria {
+
+    margin-bottom: 70px;
+}
+
+
+.titulo-categoria {
+
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    margin-bottom: 25px;
+}
+
+
+.titulo-categoria::after {
+
+    content: "";
+
+    height: 1px;
+
+    flex: 1;
+
+    margin-left: 18px;
+
+    background-color: #b8b49b;
+}
+
+
+.titulo-categoria h2 {
+
+    font-family: Georgia, serif;
+
+    font-size: 21px;
+
+    color: #f8f3e8;
+
+    background-color: #68724d;
+
+    padding: 10px 18px;
+
+    border-radius: 5px;
+
+    white-space: nowrap;
+}
+
+
+/* Título JavaScript */
+
+.titulo-categoria.javascript h2 {
+
+    background-color: #c49a43;
+}
+
+
+.titulo-categoria.javascript::after {
+
+    background-color: #d1b77d;
+}
+
+
+/* ============================= */
+/* LISTA */
+/* ============================= */
+
+.lista-projetos {
+
+    width: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+}
+
+
+/* ============================= */
+/* PROJETO */
+/* ============================= */
+
+.projeto {
+
+    width: 100%;
+
+    min-height: 75px;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 15px 20px;
+
+    background-color: #faf6ed;
+
+    border: 1px solid #d8cdb9;
+
+    border-radius: 7px;
+
+    transition: 0.2s;
+}
+
+
+.projeto:hover {
+
+    background-color: #eee6d6;
+
+    border-color: #aaa98e;
+
+    transform: translateX(3px);
+}
+
+
+/* ============================= */
+/* NÚMERO */
+/* ============================= */
+
+.numero {
+
+    width: 40px;
+
+    height: 40px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    margin-right: 18px;
+
+    border-radius: 5px;
+
+    background-color: #68724d;
+
+    color: white;
+
+    font-size: 13px;
+
+    font-weight: bold;
+}
+
+
+/* Números JavaScript */
+
+.projeto.js .numero {
+
+    background-color: #c49a43;
+}
+
+
+/* ============================= */
+/* NOME DO PROJETO */
+/* ============================= */
+
+.projeto h3 {
+
+    flex: 1;
+
+    font-family: Georgia, serif;
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    color: #493b30;
+}
+
+
+/* ============================= */
+/* LINK */
+/* ============================= */
+
+.projeto a {
+
+    color: #68724d;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    white-space: nowrap;
+
+    margin-left: 20px;
+}
+
+
+.projeto a:hover {
+
+    text-decoration: underline;
+}
+
+
+/* Links JavaScript */
+
+.projeto.js a {
+
+    color: #a47726;
+}
+
+
+/* ============================= */
+/* SOBRE / CONTATO */
+/* ============================= */
+
+.informacao {
+
+    margin-top: 80px;
+
+    padding-top: 35px;
+
+    text-align: center;
+
+    border-top: 1px solid #d2c7b3;
+}
+
+
+.informacao h2 {
+
+    font-family: Georgia, serif;
+
+    font-size: 28px;
+
+    color: #493b30;
+
+    margin-bottom: 15px;
+}
+
+
+.informacao p {
+
+    color: #786b5c;
+
+    font-size: 15px;
+
+    line-height: 1.6;
+}
+
+
+/* ============================= */
+/* FOOTER */
+/* ============================= */
+
+footer {
+
+    text-align: center;
+
+    color: #887a67;
+
+    font-size: 14px;
+
+    margin: 70px 0 30px;
+}
+
+
+/* ============================= */
+/* CELULAR */
+/* ============================= */
+
+@media (max-width: 700px) {
+
+    header {
+
+        height: auto;
+
+        padding: 20px 5%;
+
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+
+    nav {
+
+        gap: 20px;
+    }
+
+
+    main {
+
+        width: 90%;
+
+        margin: 45px auto;
+    }
+
+
+    .inicio h1 {
+
+        font-size: 35px;
+    }
+
+
+    .titulo-categoria h2 {
+
+        font-size: 18px;
+
+        padding: 9px 13px;
+    }
+
+
+    .projeto {
+
+        padding: 12px 14px;
+    }
+
+
+    .numero {
+
+        width: 35px;
+
+        height: 35px;
+
+        margin-right: 12px;
+    }
+
+
+    .projeto h3 {
+
+        font-size: 15px;
+    }
+
+
+    .projeto a {
+
+        font-size: 12px;
+
+        margin-left: 10px;
+    }
+
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Among-us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dgCabecalho">
+        <div class="dgContainer">
+            <img src="./assets/among-05.png" alt="" class="dgImg">
+            <div class="dgContainerMenor">
+                <h2>TENTATIVAS</h2>
+                <div class="dgTentativasCont">
+                <h2 class="dgContador"></h2>
+                <h2 class="dgTentativas">/6</h2>
+                </div>
+                <p class="dgPalavra"></p>
+            </div>
+            <p class="dgRegras">Adivinhe a palavra secreta de 5 letras.</p>
+        </div>
+        <button class="dgBtnResete"></button>
+    </div>
+    
+    <div class="dgOverlay">
+        <button class="dgBtnCloseV"></button>
+        <h1>Vitória</h1>
+        <img src="./assets/among-05.png" alt="">
+    </div>
+    <div class="dgOverlayD">
+        <button class="dgBtnCloseD"></button>
+        <h1>Derrota</h1>
+        <img src="./assets/among-05.png" alt="">
+    </div>
+    <div class="dgJogo">
+        <div class=".dgAcertarInput">
+            <input type="text" class="dgInputText" placeholder="Acerte a senha" maxlength="5" >
+            <button class="dgBtnEnviar">ENVIAR</button>
+        </div>
+        <div class="dgTermo">
+            
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

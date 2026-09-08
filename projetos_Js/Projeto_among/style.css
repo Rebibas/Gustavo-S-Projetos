@@ -1,0 +1,389 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #0A1B2D;
+    min-height: 100vh; 
+}
+
+p{
+    color: #9FB5C9;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.dgPalavra{
+    display: none;
+}
+
+.dgCabecalho {
+    width: 100%;
+    background-color: #081728;
+    display: flex;
+    align-items: center;
+    position: relative;
+    padding: 20px 15px;
+    border-bottom: 4px solid #051222
+}
+
+.dgContainer {
+    width: 100%;
+    max-width: 100%;
+    background-color: #081728;
+    color: #9FB5C9;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    flex-direction: column;
+    margin-left: 180px;
+    
+}
+
+.dgContainerMenor {
+    width: 240px;
+    height: 143px;
+    border: 4px solid #051222;
+    border-radius: 20px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding-top: 20px;
+    margin-left: 80px;
+}
+.dgTentativasCont{
+    display: flex;
+    border-radius: 20px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding-top: 5px;
+    font-size: 48px;
+    color: #2B4056;
+}
+.dgContador{
+    color: #238e4b;
+}
+
+.dgTermo{
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-wrap: wrap;
+    color: #FFFFFF;
+    font-size: 30px;
+    font-weight: 700;
+    font-family: Arial, Helvetica, sans-serif;
+    gap: 10px;
+}
+
+.dgQuadrado{
+    width: 60px;
+    height: 60px;
+    background:#06111F;
+    border: 3px solid #2B4056;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.dgLinha {
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-wrap: wrap;
+    color: white;
+    gap: 10px;
+}
+
+.dgBtnResete{
+    width: 45px;
+    height: 45px;
+    padding: 5px;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    border: 0px;
+    background-repeat: no-repeat;
+    background-image: url(./assets/return.png);
+    background-position: center;
+    cursor: pointer;
+    background-color: #081728;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.dgBtnResete:hover {
+    border: 0px;
+    background-image: url(./assets/return-hover.png);
+}
+.dgBtnCloseD{
+    width: 45px;
+    height: 45px;
+    padding: 5px;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    border: 0px;
+    background-repeat: no-repeat;
+    background-image: url(./assets/close.png);
+    background-position: center;
+    cursor: pointer;
+    background-color: #081728;
+    margin: 20px;
+    border-radius: 10px;
+}
+.dgBtnCloseD:hover{
+    border: 0px;
+    background-image: url(./assets/close-hover.png)
+}
+.dgBtnCloseV{
+    width: 45px;
+    height: 45px;
+    padding: 5px;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    border: 0px;
+    background-repeat: no-repeat;
+    background-image: url(./assets/close.png);
+    background-position: center;
+    cursor: pointer;
+    background-color: #081728;
+    margin: 20px;
+    border-radius: 10px;
+}
+.dgBtnCloseV:hover{
+    border: 0px;
+    background-image: url(./assets/close-hover.png)
+}
+.dgInputText {
+    width: 340px;
+    height: 46px;
+    color: #5D5D5D;
+    background-color: #06111F;
+    border: 3px solid #2B4056;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.dgJogo {
+    width: 100%;
+    max-width: 380px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    flex-wrap: wrap;
+    border: 4px solid #081625;
+    border-radius: 20px;
+    margin: 29px auto;
+    padding: 15px;
+}
+
+.dgImg {
+    width: 120px;
+    display: flex;
+    position: absolute;
+    left: 450px;
+    top: 45px;
+}
+
+.dgBtnEnviar {
+    width: 100%;
+    height: 37px;
+    padding: 10px;
+    color: #081625;
+    font-size: 22px;
+    font-weight: 700;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    background-color:#2B4056;
+    border: 3px solid #06111F;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+.dgCerto {
+    background-color: #238C49;
+    border: 0px;
+}
+
+.dgError {
+    background-color: #06111F;
+}
+.dgQuase{
+    background-color: #CB9D21;
+    border: 0px;
+}
+
+.dgPalavra{
+    display: none;
+}
+
+.dgOverlay {
+    display: none;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-image: url(assets/background-victory.png);
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    background-position: center;
+    color: #00C0DD;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    font-size: 28px;
+}
+.dgOverlay h1{
+    padding: 10px;
+}
+.dgOverlay img{
+    width: 170px;
+}
+
+.dgOverlayD{
+    display: none;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-image: url(assets/background-defeat.png);
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    background-position: center;
+    color: #de0000;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    font-size: 28px;
+}
+.dgOverlayD h1{
+    padding: 10px;
+}
+.dgOverlayD img{
+    width: 170px;
+}
+
+.dgDesativo{
+    display: none;
+}
+
+dgContadorId{
+    color: green;
+}
+
+.dgAtivo{
+    display: flex;
+}
+
+
+
+@media (max-width: 480px) {
+    p{
+        font-size: 14px;
+    }
+    .dgInputText{
+        width: 274px;
+    }
+    .dgCabecalho {
+        margin: 0 5px;
+        padding-bottom: 30px;
+    }
+    .dgContainer{
+        margin-left: 100px;
+        padding-top: 0px;
+        margin-top: 0px;
+        font-size: 18px;
+        gap: 15px;
+    }
+    .dgTentativasCont{
+        font-size:30px;
+    }
+    .dgContainerMenor {
+        width: 200px;
+        height: 100px;
+        padding-top: 10px;
+        margin-left: 0px
+    }
+    .dgContainer p {
+        margin-top: 12px;
+        margin-left: -45px;
+    }
+
+    .dgImg {
+        width: 90px;
+        display: flex;
+        position: absolute;
+        left: 80px;
+        top: 26px;
+    }
+    .dgRegras {
+        display: flex;
+        position: absolute;
+        top: 120px;
+    }
+
+    .dgJogo {
+        padding: 10px;
+        width: 310px;
+    }
+
+    .dgQuadrado {
+        width: 50px;
+        height: 50px;
+    }
+
+    .dgLinha {
+        gap: 6px;
+        font-size: 22px;
+    }
+
+    .dgBtnEnviar {
+        font-size: 18px;
+    }
+    .dgOverlayD {
+        background-size: 300%;
+        background-repeat: no-repeat; 
+        font-size: 42px;
+    }
+    .dgOverlay {
+        background-size: 300%;
+        background-repeat: no-repeat; 
+        font-size: 42px;
+    }
+    .dgContainerMenor{
+        padding-top: 10px;
+    }
+    .dgPalavra{
+        display: none;
+    }
+    
+}
