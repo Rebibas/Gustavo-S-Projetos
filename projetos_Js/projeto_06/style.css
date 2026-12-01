@@ -11,6 +11,11 @@ body{
     align-items: center;
     justify-content: center;
     background-color: #14213D;
+
+    background-image: url(assets/7f6a6ab6-8493-46b3-9c5f-4c729b68d93a.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
 }
 .toDo{
     background-color: #7B2CBF ;
@@ -73,13 +78,6 @@ body{
     border: 2px solid #A9D6E5;
     background-color: #5022bd;
     color: #A9D6E5;
-}
-body{
-    background-image: url(assets/4ce8132f-49c9-40da-bab3-56d046b123f7.png);
-    background-repeat: no-repeat;
-    background-position: start;
-    background-size: cover;
-    background-size: 47%;
 }
 ul{
     align-items: center;
